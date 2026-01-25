@@ -1,6 +1,6 @@
 [project]
 name = "itermspace"
-version = "0.1.0"
+version = "0.0.1"
 description = "Launch iTerm2 workspaces from YAML configuration"
 readme = "README.md"
 license = { text = "MIT" }
