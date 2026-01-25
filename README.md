@@ -32,6 +32,9 @@ uv tool install itermspace
 
 # Or using pip
 pip install itermspace
+
+# Or without installation
+uvx itermspace
 ```
 
 ## Usage
